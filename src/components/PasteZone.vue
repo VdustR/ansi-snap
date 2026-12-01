@@ -19,9 +19,7 @@ const isMac = window.navigator.userAgent.includes("Mac");
         <rect x="8" y="2" width="8" height="4" rx="1" ry="1" />
       </svg>
     </div>
-    <p class="paste-text">
-      Press <kbd>{{ isMac ? "⌘" : "Ctrl" }}+V</kbd> to paste terminal output
-    </p>
+    <p class="paste-text">Press <kbd>{{ isMac ? "⌘" : "Ctrl" }}+V</kbd> to paste terminal output</p>
     <p class="paste-hint">Supports rich text with ANSI colors from Ghostty and other terminals</p>
   </div>
 </template>
