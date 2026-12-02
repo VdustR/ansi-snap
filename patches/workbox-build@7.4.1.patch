@@ -1,0 +1,26 @@
+diff --git a/build/lib/get-file-details.js b/build/lib/get-file-details.js
+index 0287db05f57e3168cbcf734602dcda6640af32cb..a7a08bf5fa1efe057e119abc4631554d32df0be6 100644
+--- a/build/lib/get-file-details.js
++++ b/build/lib/get-file-details.js
+@@ -11,7 +11,7 @@ var __importDefault = (this && this.__importDefault) || function (mod) {
+ };
+ Object.defineProperty(exports, "__esModule", { value: true });
+ exports.getFileDetails = void 0;
+-const glob_1 = require("glob");
++const glob_1 = require("glob/raw");
+ const upath_1 = __importDefault(require("upath"));
+ const errors_1 = require("./errors");
+ const get_file_size_1 = require("./get-file-size");
+diff --git a/src/lib/get-file-details.ts b/src/lib/get-file-details.ts
+index c81695ab3bcdaaea5fb14e4afb55ae0a71ed3641..e7dc1756a67c93f309da25385c2e070b25bc4bdc 100644
+--- a/src/lib/get-file-details.ts
++++ b/src/lib/get-file-details.ts
+@@ -6,7 +6,7 @@
+   https://opensource.org/licenses/MIT.
+ */
+ 
+-import {globSync} from 'glob';
++import {globSync} from 'glob/raw';
+ import upath from 'upath';
+ 
+ import {errors} from './errors';
