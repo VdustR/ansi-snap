@@ -46,7 +46,7 @@
       "@vue/shared": "3.5.42",
       "serialize-javascript@<7.1.3": "7.1.3",
       "workbox-build>glob": "14.0.6",
-      "minimatch@<11.0.8": "11.0.8"
+      "minimatch@<11.0.10": "11.0.10"
     },
     "patchedDependencies": {
       "workbox-build@7.4.1": "patches/workbox-build@7.4.1.patch"
